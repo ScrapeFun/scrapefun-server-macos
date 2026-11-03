@@ -1,10 +1,11 @@
-# ScrapeFun Server for macOS
+<div align="center">
+  <img src="./docs/images/server-icon.png" alt="ScrapeFun Server" width="80" />
+  <h1>ScrapeFun Server for macOS</h1>
+  <p><a href="./README.md">简体中文</a> · <strong>English</strong></p>
+  <p><a href="https://scrapefun.com/?lang=en">Website</a> · <a href="https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0">Download</a> · <a href="https://github.com/HaoweiLi97/scrapefun-server-macos/releases">All releases</a> · <a href="https://scrapefun.com/?lang=en#/docs">Documentation</a></p>
+</div>
 
-[简体中文](./README.md) · **English**
-
-[Product overview](https://github.com/HaoweiLi97/ScrapeFun/blob/main/README.en.md) · [Stable downloads](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/latest) · [All releases](https://github.com/HaoweiLi97/scrapefun-server-macos/releases) · [Online documentation](https://scrapefun.com/?lang=en#/docs)
-
-> Updated: 2026-09-28. Versions and assets below are the stable releases checked on this date. Follow the corresponding Release for later changes.
+> Updated: 2026-11-03. Versions and assets below are the stable releases checked on this date. Follow the corresponding Release for later changes.
 
 A native macOS menu-bar host with the ScrapeFun Server runtime and a browser-based management interface. Manage movie, TV, comic, and remote WebDAV / AList libraries on your Mac, and let Clients on other devices connect.
 
@@ -12,18 +13,18 @@ A native macOS menu-bar host with the ScrapeFun Server runtime and a browser-bas
 
 | Item | Current stable release |
 | --- | --- |
-| Version | [0.3.3](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.3.3) |
-| System | macOS 13 or later |
+| Version | [0.5.0](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0) |
+| System | macOS 27.0 or later |
 | Architecture | Apple Silicon / arm64, M1 or later |
-| Package | `scrapefun-server-macos-arm64-0.3.3-stable.dmg` |
+| Package | `scrapefun-server-macos-arm64-0.5.0-stable.dmg` |
 | Trust status | Ad-hoc integrity signature; not Apple Developer ID signed or notarized |
 
-Download the DMG from the [stable download page](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/latest). An Intel version is not currently provided.
+Download the DMG from the [0.5.0 download page](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0). An Intel version is not currently provided.
 
 ## Installation and first launch
 
 1. Open the official DMG and drag `ScrapeFun Server.app` into Applications.
-2. For 0.3.3, run the command required by that release before first launch:
+2. For 0.5.0, run the command required by that release before first launch:
 
    ```bash
    xattr -dr com.apple.quarantine "/Applications/ScrapeFun Server.app"
@@ -52,11 +53,16 @@ Business data is in the `data` subdirectory and logs are in `logs`. Installing o
 
 ## Updates
 
-Check for updates through the menu bar or web settings, or install a newer DMG over the current version. In-app updates use Sparkle and support stable / beta channels. Updating restarts Server and interrupts playback and background tasks. Also back up before switching channels; older versions are not guaranteed to read newer data.
+Install 0.5.0 manually from its DMG; this package is not distributed through in-app automatic updates. Back up data and quit Server before replacing the app in Applications. Keep the existing data directory. Restarting briefly interrupts playback and background tasks.
 
-## Troubleshooting
+Older versions may still check their automatic-update channel. Use the version-specific download link on this page to install 0.5.0.
+
+<details>
+<summary>Troubleshooting</summary>
 
 If launch fails, check the system version, architecture, application location, and release-specific first-launch requirements. For service problems, open the log directory from the menu bar. Include Server version, port configuration, and logs with sensitive details removed in reports.
+
+</details>
 
 ## Support and licensing
 

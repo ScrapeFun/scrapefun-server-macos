@@ -1,10 +1,11 @@
-# ScrapeFun Server for macOS
+<div align="center">
+  <img src="./docs/images/server-icon.png" alt="ScrapeFun Server" width="80" />
+  <h1>ScrapeFun Server for macOS</h1>
+  <p><strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
+  <p><a href="https://scrapefun.com/">官网</a> · <a href="https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0">下载安装</a> · <a href="https://github.com/HaoweiLi97/scrapefun-server-macos/releases">全部发行</a> · <a href="https://scrapefun.com/#/docs">使用文档</a></p>
+</div>
 
-**简体中文** · [English](./README.en.md)
-
-[产品主页](https://github.com/HaoweiLi97/ScrapeFun) · [稳定版下载](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/latest) · [全部发行](https://github.com/HaoweiLi97/scrapefun-server-macos/releases) · [在线文档](https://scrapefun.com/#/docs)
-
-> 文档更新：2026-09-28。下列版本和资产为核对当日的稳定版；后续以对应 Release 为准。
+> 文档更新：2026-11-03。下列版本和资产为核对当日的稳定版；后续以对应 Release 为准。
 
 macOS 原生菜单栏宿主，内置 ScrapeFun Server 运行时，并通过浏览器提供管理界面。可在 Mac 上管理影视、漫画与 WebDAV / AList 远程媒体库，也可供其他设备的 Client 连接。
 
@@ -12,18 +13,18 @@ macOS 原生菜单栏宿主，内置 ScrapeFun Server 运行时，并通过浏�
 
 | 项目 | 当前稳定版 |
 | --- | --- |
-| 版本 | [0.3.3](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.3.3) |
-| 系统 | macOS 13 或更新版本 |
+| 版本 | [0.5.0](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0) |
+| 系统 | macOS 27.0 或更新版本 |
 | 架构 | Apple Silicon / arm64，M1 及更新芯片 |
-| 安装包 | `scrapefun-server-macos-arm64-0.3.3-stable.dmg` |
+| 安装包 | `scrapefun-server-macos-arm64-0.5.0-stable.dmg` |
 | 信任状态 | ad-hoc 完整性签名，未经 Apple Developer ID 签名或公证 |
 
-从[稳定版下载页](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/latest)获取 DMG。当前不提供 Intel 版本。
+从[0.5.0 手动下载页](https://github.com/HaoweiLi97/scrapefun-server-macos/releases/tag/v0.5.0)获取 DMG。当前不提供 Intel 版本。
 
 ## 安装与首次启动
 
 1. 打开官方 DMG，将 `ScrapeFun Server.app` 拖入“应用程序”。
-2. 对 0.3.3，在首次启动前运行该版本要求的命令：
+2. 对 0.5.0，在首次启动前运行该版本要求的命令：
 
    ```bash
    xattr -dr com.apple.quarantine "/Applications/ScrapeFun Server.app"
@@ -52,11 +53,16 @@ macOS 原生菜单栏宿主，内置 ScrapeFun Server 运行时，并通过浏�
 
 ## 更新
 
-通过菜单栏或网页设置检查更新，或下载新版 DMG 覆盖安装。应用内更新采用 Sparkle，支持 stable / beta 频道。更新会重启 Server，中断播放与后台任务；切换频道前也应备份，旧版本不保证能读取较新版本的数据。
+0.5.0 请手动下载安装 DMG，不通过应用内自动更新分发。先备份数据并退出 Server，再替换“应用程序”中的旧版本；保留原有数据目录。重启会短暂中断播放和后台任务。
 
-## 故障排查
+旧版本的更新检查可能仍指向其自动更新频道；要安装 0.5.0，请使用本页的指定版本下载链接。
+
+<details>
+<summary>故障排查</summary>
 
 启动失败时检查系统版本、架构、应用位置及 Release 的首次启动要求。服务异常时通过菜单栏查看日志目录，反馈时提供 Server 版本、端口配置和脱敏日志。
+
+</details>
 
 ## 支持与授权
 
