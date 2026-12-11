@@ -1,0 +1,35 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ScrapeFun Server</title>
+        <item>
+            <title>0.8.43</title>
+            <pubDate>Thu, 10 Dec 2026 19:55:26 -0700</pubDate>
+            <sparkle:version>20261210194944</sparkle:version>
+            <sparkle:shortVersionString>0.8.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description xml:lang="en"><![CDATA[<p>Installing restarts the server and interrupts active sessions. Your data and settings are kept.</p><h3>ScrapeFun 0.8.13</h3>
+<p>ScrapeFun Server for Windows and macOS now supports in-app updates for installations downloaded from GitHub.</p>
+<h3>Improvements</h3>
+<p>• ScrapeFun verifies the update before installing it. You can choose when to install.</p>
+<h3>Before updating</h3>
+<p>• If you installed the manual-download edition of 0.8.12, install this version over it once. Your data and settings are kept.</p>
+<p>• Installation restarts the server and may briefly interrupt playback and background tasks.</p>
+<p>• Windows may ask you to approve running the installer. The macOS installer is not notarized by Apple and may require approval in System Settings.</p>]]></description>
+            <description xml:lang="zh-Hans"><![CDATA[<p>安装会重启服务器并中断当前连接，数据和设置会保留。</p><h3>ScrapeFun 0.8.13</h3>
+<p>Windows 和 macOS 的 GitHub 服务端现已支持在应用内检查并安装更新。</p>
+<h3>改进</h3>
+<p>• 更新包通过校验后才会安装，你可以自行选择安装时间。</p>
+<h3>更新前须知</h3>
+<p>• 从 0.8.12 手动版升级时，请覆盖安装一次新版。现有数据和设置会保留。</p>
+<p>• 安装更新会重启服务，播放和后台任务可能短暂中断。</p>
+<p>• Windows 可能会要求确认运行安装程序。macOS 安装包未经 Apple 公证，首次打开时可能需要在系统设置中确认。</p>]]></description>
+            <enclosure url="https://github.com/ScrapeFun/scrapefun-server-macos/releases/download/v0.8.13/scrapefun-server-macos-arm64-0.8.13-stable.dmg" length="273141775" type="application/octet-stream" sparkle:edSignature="Q0YV5gGmPH3YRtrTVw1XvMV4h7LoA8n7/EiOixiCoyxfB+pCV5nXq/Ku8tO+mlfhYe1WZKhpcfkTkQ8z4lDyCA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 7RSEmiz4rtJ9VcRW15Fn9GHBYsEm53cJiPyc9vDL8Txl5WVUKDssOcwFV5Wl2rbu9mxsPdn3hXVewQe+KiGHDg==
+length: 2776
+-->
